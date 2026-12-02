@@ -1,0 +1,18 @@
+{
+  "name": "langchain",
+  "version": "1.0.0",
+  "title": "مكتبة langchain للغة APL",
+  "description": "سلاسل النماذج اللغوية. كلمات عربية للغة APL تلف حزمة langchain.",
+  "entry": "langchain_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "langchain"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "langchain"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-langchain"
+}
