@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة langchain للغة APL
 
 سلاسل النماذج اللغوية. كلمات عربية للغة APL تلف حزمة Python الحقيقية `langchain`.
